@@ -1,0 +1,26 @@
+footer {
+  background-color: hsl(225, 5%, 15%);
+  color: #fff;
+  padding: 40px 10%; 
+  text-align: center;
+  font-size: 0.95rem;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+footer h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #ff7f50;
+}
+
+footer p {
+  margin: 5px 0 0;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.5;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 20px;
+}
+

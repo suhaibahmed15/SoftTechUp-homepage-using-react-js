@@ -1,0 +1,97 @@
+.how-it-works {
+  padding: 100px 10%;
+  background: linear-gradient(135deg, #f0f4ff, #ffffff);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.how-it-works::before,
+.how-it-works::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(79, 70, 229, 0.08);
+  z-index: 0;
+}
+
+.how-it-works::before {
+  width: 200px;
+  height: 200px;
+  top: -50px;
+  left: -50px;
+  animation: float 12s ease-in-out infinite;
+}
+
+.how-it-works::after {
+  width: 250px;
+  height: 250px;
+  bottom: -80px;
+  right: -80px;
+  background: rgba(30, 58, 138, 0.05);
+  animation: float 16s ease-in-out infinite alternate;
+}
+
+.how-it-works h2 {
+  font-size: 3rem;
+  margin-bottom: 50px;
+  color: #4f46e5;
+  position: relative;
+  display: inline-block;
+}
+
+.how-it-works h2::after {
+  content: '';
+  width: 70px;
+  height: 4px;
+  background: #ff7f50;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  z-index: 1;
+  position: relative;
+}
+
+.step-card {
+  background: linear-gradient(145deg, #ffffff, #f7f7ff);
+  padding: 30px 20px;
+  border-radius: 16px;
+  width: 260px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: all 0.4s ease;
+  cursor: default;
+}
+
+.step-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  background: linear-gradient(135deg, #4f46e5, #ff7f50);
+  color: #fff;
+}
+
+.step-card h3 {
+  color: #1e3a8a;
+  margin-bottom: 15px;
+  transition: color 0.3s ease;
+}
+
+.step-card:hover h3 {
+  color: #fff;
+}
+
+.step-card p {
+  color: #555;
+  line-height: 1.6;
+  transition: color 0.3s ease;
+}
+
+.step-card:hover p {
+  color: #f0f0f0;
+}

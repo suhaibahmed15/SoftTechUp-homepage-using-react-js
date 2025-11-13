@@ -1,0 +1,87 @@
+.cta {
+  padding: 100px 10%;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9); 
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  color: #1e3a8a; 
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1); 
+}
+
+.cta::before,
+.cta::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(79, 70, 229, 0.05); 
+  z-index: 0;
+}
+
+.cta::before {
+  width: 200px;
+  height: 200px;
+  top: -50px;
+  left: -50px;
+  animation: float 10s ease-in-out infinite alternate;
+}
+
+.cta::after {
+  width: 250px;
+  height: 250px;
+  bottom: -80px;
+  right: -80px;
+  animation: float 12s ease-in-out infinite alternate-reverse;
+}
+
+.cta h2 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  font-weight: 700;
+  position: relative;
+  z-index: 1;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.1); 
+}
+
+.cta-btn {
+  padding: 18px 45px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  border: 2px solid #4f46e5; 
+  background: transparent;
+  color: #4f46e5; 
+  border-radius: 12px;
+  cursor: pointer;
+  z-index: 1;
+  position: relative;
+  transition: all 0.4s ease;
+  overflow: hidden;
+}
+
+.cta-btn::before {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: #4f46e5; 
+  transition: width 0.4s ease;
+  border-radius: 12px;
+  z-index: -1;
+}
+
+.cta-btn:hover::before {
+  width: 100%;
+}
+
+.cta-btn:hover {
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(79,70,229,0.3); 
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(15px) rotate(30deg); }
+}
